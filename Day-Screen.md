@@ -7,4 +7,5 @@ Individual Job Cards displays the following information:
 * Client Address
 * Job Description
 
+In the bottom right corner of the screen, there is a button with a plus symbol which is where the user can add a new client for the selected day.
 Tapping a Job Card brings the user to the Job screen.
