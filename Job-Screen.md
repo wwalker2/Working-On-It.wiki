@@ -11,3 +11,4 @@ This information includes:
 * Job End Date
 
 There is also a message button that can be used to send the client premade/custom text messages.
+At the top of the screen, there is an Edit button that allows the user to edit information on this particular entry and a Delete button that deletes the entire entry.
