@@ -6,7 +6,7 @@ The user has the option to switch from a calendar view to a list view.
 This List displays all of the scheduled jobs in chronological order.
 
 In the top left corner is a button that shows the main menu which contains the following buttons:
-* Settings
-* Help
+* Settings - Adjusts the app's functionality
+* Help - Contains FAQ's
 
 Clicking on a day switches to the Day screen.
